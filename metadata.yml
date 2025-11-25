@@ -1,0 +1,18 @@
+---
+:id: 154861403
+:submitters:
+- :name: Justin Duhamel
+  :email: jduhamel@seas.upenn.edu
+- :name: Jennifer Jung
+  :email: jennjung@seas.upenn.edu
+- :name: Joah Kim
+  :email: joahkim@seas.upenn.edu
+- :name: Fariha Tamboli
+  :email: ftamboli@seas.upenn.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2022-12-19 03:01:41.317049000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2022-12-18 19:01:41.317049000 Z
+:status: processed
+:score: 90.0
